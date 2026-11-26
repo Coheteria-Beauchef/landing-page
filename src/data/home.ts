@@ -176,19 +176,6 @@ export const teamAreas: TeamArea[] = [
     coverImageAlt: "Logo de Cohetería Beauchef",
   },
   {
-    id: "marketing-finanzas",
-    kind: "support",
-    lead: {
-      name: "Fernanda Arias",
-      role: "Marketing y Finanzas",
-      imageSrc: `${baseUrl}team/fernanda-arias.webp`,
-      imageAlt: "Foto de Fernanda Arias",
-    },
-    members: ["Aylén Huentemil", "Javiera Seguel", "Luciano Cermenati", "Martín Alcalde"],
-    coverImageSrc: teamDefaultImageSrc,
-    coverImageAlt: "Logo de Cohetería Beauchef",
-  },
-  {
     id: "motor",
     kind: "area",
     lead: {
@@ -208,6 +195,19 @@ export const teamAreas: TeamArea[] = [
       "Xavier Lorca",
     ],
     description: "Equipo encargado del diseño, las pruebas y el desarrollo del motor del cohete.",
+    coverImageSrc: teamDefaultImageSrc,
+    coverImageAlt: "Logo de Cohetería Beauchef",
+  },
+  {
+    id: "marketing-finanzas",
+    kind: "support",
+    lead: {
+      name: "Fernanda Arias",
+      role: "Marketing y Finanzas",
+      imageSrc: `${baseUrl}team/fernanda-arias.webp`,
+      imageAlt: "Foto de Fernanda Arias",
+    },
+    members: ["Aylén Huentemil", "Javiera Seguel", "Luciano Cermenati", "Martín Alcalde"],
     coverImageSrc: teamDefaultImageSrc,
     coverImageAlt: "Logo de Cohetería Beauchef",
   },
