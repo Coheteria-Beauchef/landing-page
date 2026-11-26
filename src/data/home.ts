@@ -124,8 +124,8 @@ export const teamAreas: TeamArea[] = [
     ],
     description:
       "Equipo encargado de la aviónica, la carga útil, la adquisición de datos y los sistemas de telemetría.",
-    coverImageSrc: teamDefaultImageSrc,
-    coverImageAlt: "Logo de Cohetería Beauchef",
+    coverImageSrc: `${baseUrl}team/equipos/avionica-payload.webp`,
+    coverImageAlt: "Circuito electrónico con un LED azul encendido sobre una protoboard",
   },
   {
     id: "combustible-procesos",
@@ -146,8 +146,8 @@ export const teamAreas: TeamArea[] = [
     ],
     description:
       "Equipo encargado de la propulsión, los combustibles y los procesos de fabricación asociados.",
-    coverImageSrc: teamDefaultImageSrc,
-    coverImageAlt: "Logo de Cohetería Beauchef",
+    coverImageSrc: `${baseUrl}team/equipos/combustible-procesos.webp`,
+    coverImageAlt: "Cuatro granos de combustible sólido con perforación central sobre un mesón de laboratorio",
   },
   {
     id: "fuselaje",
@@ -172,8 +172,8 @@ export const teamAreas: TeamArea[] = [
       "María José Ganora",
     ],
     description: "Equipo encargado del fuselaje, la estructura y el montaje del vehículo.",
-    coverImageSrc: teamDefaultImageSrc,
-    coverImageAlt: "Logo de Cohetería Beauchef",
+    coverImageSrc: `${baseUrl}team/equipos/fuselaje.webp`,
+    coverImageAlt: "Fuselaje rojo de un cohete con sus aletas, sobre un mesón de trabajo",
   },
   {
     id: "motor",
@@ -195,8 +195,8 @@ export const teamAreas: TeamArea[] = [
       "Xavier Lorca",
     ],
     description: "Equipo encargado del diseño, las pruebas y el desarrollo del motor del cohete.",
-    coverImageSrc: teamDefaultImageSrc,
-    coverImageAlt: "Logo de Cohetería Beauchef",
+    coverImageSrc: `${baseUrl}team/equipos/motor.webp`,
+    coverImageAlt: "Prueba de motor con un chorro de vapor junto a una bandera de Chile y un integrante en una escalera",
   },
   {
     id: "marketing-finanzas",
@@ -208,8 +208,9 @@ export const teamAreas: TeamArea[] = [
       imageAlt: "Foto de Fernanda Arias",
     },
     members: ["Aylén Huentemil", "Javiera Seguel", "Luciano Cermenati", "Martín Alcalde"],
-    coverImageSrc: teamDefaultImageSrc,
-    coverImageAlt: "Logo de Cohetería Beauchef",
+    coverImageSrc: `${baseUrl}team/equipos/marketing-finanzas.webp`,
+    coverImageAlt:
+      "Logos de los sponsors: Creality, TodoToner.cl, Fabrícala, REITE, Alutipo, Ansys, ESSS, Micro Automación, Maquintel y Solmek Chile",
   },
   {
     id: "vinculacion-rrss",
@@ -232,8 +233,8 @@ export const teamAreas: TeamArea[] = [
     ],
     description:
       "Equipo encargado de comunicación, difusión, redes sociales y vinculación con la comunidad.",
-    coverImageSrc: teamDefaultImageSrc,
-    coverImageAlt: "Logo de Cohetería Beauchef",
+    coverImageSrc: `${baseUrl}team/equipos/vinculacion-rrss.webp`,
+    coverImageAlt: "Integrantes del equipo en un stand de Cohetería Beauchef con un cohete en exhibición",
   },
 ];
 
