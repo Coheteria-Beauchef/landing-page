@@ -147,22 +147,6 @@ const teamDialogId = (id: string) => `team-dialog-${id}`;
         </div>
 
         <div class="flex flex-col items-center gap-16">
-          {
-            professors.length > 0 && (
-              <section class="flex w-full flex-col items-center gap-8">
-                <h2 class="text-center text-2xl font-black leading-tight tracking-[-0.03em] text-[#1025B9] underline decoration-[#1025B9]/30 decoration-2 underline-offset-8 sm:text-3xl">
-                  Profesores de apoyo
-                </h2>
-
-                <div class="flex flex-wrap justify-center gap-6">
-                  {professors.map((professor) => (
-                    <TeamCard {...professor.lead} />
-                  ))}
-                </div>
-              </section>
-            )
-          }
-
           <section class="flex w-full flex-col items-center gap-8">
             <h2
               class="text-center text-2xl font-black leading-tight tracking-[-0.03em] text-[#1025B9] underline decoration-[#1025B9]/30 decoration-2 underline-offset-8 sm:text-3xl"
@@ -171,9 +155,7 @@ const teamDialogId = (id: string) => `team-dialog-${id}`;
             </h2>
 
             <div class="flex w-full max-w-6xl flex-col items-center gap-10">
-              <div
-                class="grid w-full max-w-[620px] grid-cols-1 justify-items-center gap-6 sm:grid-cols-2"
-              >
+              <div class="flex w-full flex-wrap justify-center gap-6">
                 {captains.map((captain) => <TeamCard {...captain.lead} />)}
               </div>
 
@@ -190,7 +172,7 @@ const teamDialogId = (id: string) => `team-dialog-${id}`;
               Equipos de trabajo
             </h2>
 
-            <div class="flex w-full max-w-6xl flex-wrap justify-center gap-6">
+            <div class="flex w-full max-w-[672px] flex-wrap justify-center gap-6">
               {
                 workTeams.map((area) => (
                   <TeamCard
@@ -217,6 +199,22 @@ const teamDialogId = (id: string) => `team-dialog-${id}`;
               ))
             }
           </section>
+
+          {
+            professors.length > 0 && (
+              <section class="flex w-full flex-col items-center gap-8">
+                <h2 class="text-center text-2xl font-black leading-tight tracking-[-0.03em] text-[#1025B9] underline decoration-[#1025B9]/30 decoration-2 underline-offset-8 sm:text-3xl">
+                  Profesores de apoyo
+                </h2>
+
+                <div class="flex flex-wrap justify-center gap-6">
+                  {professors.map((professor) => (
+                    <TeamCard {...professor.lead} />
+                  ))}
+                </div>
+              </section>
+            )
+          }
         </div>
       </div>
     </main>
